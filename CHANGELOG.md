@@ -8,6 +8,7 @@ Alla noterbara ändringar dokumenteras här. Formatet följer löst
 - README säger att bilderna är egna Städly-annonser i stil med kända kampanjer. Ordet "pastischer" borttaget. Inga bilder eller sökvägar ändrade (2026-11-04).
 - README, AGENTS, CLAUDE och TODO städade för publik visning: rätt omgångsnumrering, raw-URL-mönstret, Webraketen-sidfot, inga interna sökvägar eller kampanj-ID. GitHub-beskrivning, hemsida och topics satta. Inga bilder ändrade (2026-11-04).
 - `composite-text.sh` tar bakgrundsmappen som argument och skriver bredvid sig själv i stället för hårdkodade sökvägar (2026-09-23).
+- Docs: internal text rewritten to ASD-STE100 English.
 
 ## 2026-11-02
 

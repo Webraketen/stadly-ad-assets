@@ -1,20 +1,20 @@
 # AGENTS.md
 
-Instruktioner för automationsagenter (Claude Code, Codex) i det här repot.
+Instructions for automation agents (Claude Code, Codex) in this repo.
 
-## Repot
+## Repo
 
-- **Namn:** `orangeelefant/stadly-ad-assets`
-- **Syfte:** Bildhotell för Städlys annonser. Meta hämtar bilderna via sina raw.githubusercontent.com-URL:er.
-- **Drift:** Ingen deploy. Filerna serveras direkt från `main`.
+- **Name:** `orangeelefant/stadly-ad-assets`
+- **Purpose:** Image host for the Städly ads. Meta gets the images through their raw.githubusercontent.com URLs.
+- **Operation:** No deploy. GitHub serves the files directly from `main`.
 
-## Husregler
+## House rules
 
-- Byt aldrig namn på, flytta eller ta bort en bild. Aktiva annonser pekar på URL:en.
-- Pusha direkt till `main`. En logisk ändring per commit.
-- Inga `.env`-filer, nycklar eller inloggningsuppgifter i repot.
-- Svensk text i bild sätts med `composite-text.sh`, inte av bildmodellen.
+- Never rename, move or delete an image. Active ads point to the URL.
+- Push directly to `main`. One logical change for each commit.
+- Do not put `.env` files, keys or credentials in the repo.
+- Put Swedish text on an image with `composite-text.sh`. The image model does not make the text.
 
-## Efter varje ändring
+## After each change
 
-En punkt under `## [Unreleased]` i `CHANGELOG.md` och avstämd `TODO.md`, i samma commit.
+In the same commit, add one bullet under `## [Unreleased]` in `CHANGELOG.md` and reconcile `TODO.md`.

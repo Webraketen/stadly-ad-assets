@@ -1,17 +1,17 @@
-# TODO
+# `TODO`
 
 ## Now
 
-- Inget pågående.
+- Nothing in progress.
 
 ## Next
 
-- [ ] Omgång 2, andra vågen: `c3`, `c5`, `c6`, `c8`, `c9`, `c10` testas i Meta när de fyra första gett utslag.
+- [ ] Batch 2, second wave: test `c3`, `c5`, `c6`, `c8`, `c9` and `c10` in Meta when the first four have given results.
 
 ## Done (recent)
 
-- [x] Publik README, repodokument och GitHub-metadata städade (2026-11-04)
-- [x] `c1`, `c2`, `c4`, `c7` live i Meta (2026-08-19)
-- [x] Omgång 2: tio nya annonser (`c1`-`c10`) (2026-08-19)
-- [x] Svensk text i bild sätts med ImageMagick, inte av bildmodellen (2026-08-19)
-- [x] Repodokumentation på plats (2026-08-13)
+- [x] Public README, repo docs and GitHub metadata cleaned up (2026-11-04)
+- [x] `c1`, `c2`, `c4`, `c7` live in Meta (2026-08-19)
+- [x] Batch 2: ten new ads (`c1` to `c10`) (2026-08-19)
+- [x] ImageMagick puts Swedish text on images. The image model does not (2026-08-19)
+- [x] Repo documentation in place (2026-08-13)
