@@ -6,7 +6,7 @@
 
 ## Next
 
-- [ ] Batch 2, second wave: test `c3`, `c5`, `c6`, `c8`, `c9` and `c10` in Meta when the first four have given results.
+- [ ] ⏳ Batch 2, second wave: test `c3`, `c5`, `c6`, `c8`, `c9` and `c10` in Meta when the first four have given results. _⏳ 2026-11-30: att starta nya annonser i Meta är ett budget- och kundbeslut (Städlys annonskonto), inte något en agent gör. Ingen utvärdering av c1/c2/c4/c7 finns i repot. Ägare: Christoffer. Repot är bara bildvärd; arkivering låter raw-URL:erna fungera vidare, så befintliga annonser påverkas inte._
 
 ## Done (recent)
 
